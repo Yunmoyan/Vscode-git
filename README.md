@@ -1,2 +1,2 @@
 # Vscode-git
-vscode 文件
+vscode 文件说明
